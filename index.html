@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nisanaz Müftüoğlu | Kişisel CV</title>
+
+<style>
+:root {
+    --lacivert: #172943;
+    --mavi: #315879;
+    --altin: #d4ac75;
+    --acik: #f3f6fa;
+    --yazi: #273447;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #edf1f6;
+    color: var(--yazi);
+    line-height: 1.7;
+}
+
+/* ÜST MENÜ */
+
+header {
+    background: var(--lacivert);
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin: 5px;
+}
+
+header p {
+    color: #e8c99e;
+    margin: 5px;
+}
+
+/* KARŞILAMA */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #172943,
+        #315879
+    );
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #e1eaf3;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background: var(--altin);
+    color: var(--lacivert);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* ANA CV */
+
+.cv {
+    max-width: 1100px;
+    margin: 35px auto;
+    background: white;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px #17294320;
+}
+
+/* SOL ALAN */
+
+.sidebar {
+    background: var(--lacivert);
+    color: white;
+    padding: 35px 25px;
+}
+
+.profil {
+    text-align: center;
+}
+
+.profil img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--altin);
+    background: var(--mavi);
+}
+
+.profil h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.profil p {
+    color: #dce5ef;
+    font-size: 14px;
+}
+
+.sidebar h3 {
+    color: var(--altin);
+    font-size: 15px;
+    margin-top: 35px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #ffffff40;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+.sidebar p {
+    font-size: 14px;
+}
+
+.etiketler {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.etiket {
+    background: #ffffff20;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* SAĞ ALAN */
+
+.icerik {
+    padding: 40px;
+}
+
+.bolum {
+    margin-bottom: 35px;
+}
+
+.bolum h2 {
+    font-family: Georgia, serif;
+    color: var(--lacivert);
+    font-size: 24px;
+    border-bottom: 2px solid var(--altin);
+    padding-bottom: 10px;
+}
+
+.bolum p {
+    font-size: 15px;
+}
+
+.kart {
+    background: #f7f9fc;
+    border-left: 4px solid var(--altin);
+    padding: 18px;
+    border-radius: 8px;
+    margin-top: 15px;
+    break-inside: avoid;
+}
+
+.kart h3 {
+    color: var(--lacivert);
+    margin: 0 0 8px;
+}
+
+.tarih {
+    color: #446b91;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.basari {
+    display: inline-block;
+    background: #e5f5eb;
+    color: #176044;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.yetenekler {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* PDF BUTONU */
+
+.pdf-alani {
+    text-align: center;
+    padding: 30px;
+}
+
+.pdf-buton {
+    background: var(--lacivert);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.pdf-buton:hover {
+    background: var(--mavi);
+}
+
+/* ALT BİLGİ */
+
+footer {
+    background: var(--lacivert);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* TELEFON UYUMU */
+
+@media (max-width: 768px) {
+    .cv {
+        grid-template-columns: 1fr;
+        margin: 15px;
+    }
+
+    .icerik {
+        padding: 25px;
+    }
+
+    .yetenekler {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+
+/* PDF VE YAZDIRMA */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 10mm;
+    }
+
+    body {
+        background: white;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    header,
+    .hero,
+    .pdf-alani,
+    footer {
+        display: none !important;
+    }
+
+    .cv {
+        margin: 0;
+        max-width: none;
+        width: 100%;
+        grid-template-columns: 32% 68%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .sidebar {
+        background: #172943 !important;
+        color: white !important;
+        padding: 22px 16px;
+    }
+
+    .icerik {
+        padding: 20px;
+    }
+
+    .profil img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .bolum {
+        margin-bottom: 20px;
+    }
+
+    .bolum h2 {
+        font-size: 19px;
+    }
+
+    .bolum p,
+    .kart p {
+        font-size: 12px;
+    }
+
+    .kart {
+        padding: 12px;
+    }
+
+    .kart,
+    .bolum {
+        break-inside: avoid;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nisanaz Müftüoğlu</h1>
+    <p>Kişisel CV & Portfolyo</p>
+</header>
+
+<section class="hero">
+    <h2>Merhaba, Ben Nisanaz!</h2>
+
+    <p>
+        Sosyal Hizmet alanında eğitimime devam ederken
+        kendimi geliştirmeye, yeni deneyimler kazanmaya
+        ve topluma fayda sağlamaya önem veriyorum.
+    </p>
+
+    <a href="#ozgecmis">
+        Özgeçmişimi Keşfet
+    </a>
+</section>
+
+<main class="cv" id="ozgecmis">
+
+    <!-- SOL SÜTUN -->
+
+    <aside class="sidebar">
+
+        <div class="profil">
+
+            <img
+                src="profil.jpg"
+                alt="Nisanaz Müftüoğlu profil fotoğrafı"
+            >
+
+            <h2>Nisanaz Müftüoğlu</h2>
+
+            <p>
+                Sosyal Hizmet Öğrencisi
+                <br>
+                Zabıt Katibi Adayı
+            </p>
+
+        </div>
+
+        <h3>İLETİŞİM</h3>
+
+        <p>📍 İstanbul / Bağcılar</p>
+
+        <p>
+            📞
+            <a href="tel:+905060501353">
+                0506 050 13 53
+            </a>
+        </p>
+
+        <p>
+            ✉️
+            <a href="mailto:muftuoglunisanaz@gmail.com">
+                muftuoglunisanaz@gmail.com
+            </a>
+        </p>
+
+        <h3>YABANCI DİL</h3>
+
+        <p>İngilizce: B2</p>
+
+        <h3>TEKNİK BECERİLER</h3>
+
+        <div class="etiketler">
+
+            <span class="etiket">
+                Microsoft Word
+            </span>
+
+            <span class="etiket">
+                Microsoft Excel
+            </span>
+
+            <span class="etiket">
+                Microsoft PowerPoint
+            </span>
+
+            <span class="etiket">
+                10 Parmak Klavye
+            </span>
+
+            <span class="etiket">
+                Bilgisayar Kullanımı
+            </span>
+
+        </div>
+
+        <h3>İLGİ ALANLARIM</h3>
+
+        <div class="etiketler">
+
+            <span class="etiket">Seyahat</span>
+
+            <span class="etiket">Yüzme</span>
+
+            <span class="etiket">
+                Kişisel Gelişim
+            </span>
+
+        </div>
+
+    </aside>
+
+    <!-- SAĞ SÜTUN -->
+
+    <div class="icerik">
+
+        <section class="bolum">
+
+            <h2>Hakkımda</h2>
+
+            <p>
+                İstanbul Sabahattin Zaim Üniversitesi
+                Sosyal Hizmet Bölümü 2. sınıf
+                öğrencisiyim.
+            </p>
+
+            <p>
+                2024 yılında başladığım üniversite
+                eğitimimde İngilizce hazırlık
+                programını başarıyla tamamladım.
+                Birinci sınıf eğitimimi 3,43/4,00
+                not ortalamasıyla bitirdim.
+            </p>
+
+            <p>
+                B2 düzeyinde İngilizce bilgisine,
+                bilgisayar sertifikasına ve
+                10 parmak klavye kullanma
+                becerisine sahibim.
+            </p>
+
+            <p>
+                2026 yılında zabıt katipliği
+                uygulamalı klavye sınavını ve
+                sözlü mülakatını başarıyla
+                tamamladım.
+            </p>
+
+            <p>
+                2027 yılında İstanbul Çağlayan
+                Adliyesinde zabıt katibi olarak
+                görevime başlamayı planlıyorum.
+            </p>
+
+            <p>
+                Zabıt katipliği alanında edineceğim
+                mesleki deneyimin yanı sıra,
+                Sosyal Hizmet alanındaki eğitimimi
+                ve kariyer hedeflerimi sürdürerek
+                insanlara ve topluma fayda
+                sağlamayı amaçlıyorum.
+            </p>
+
+        </section>
+
+        <section class="bolum">
+
+            <h2>Eğitim Bilgilerim</h2>
+
+            <div class="kart">
+
+                <h3>
+                    İstanbul Sabahattin Zaim Üniversitesi
+                </h3>
+
+                <p class="tarih">
+                    2024 - 2029 (Beklenen Mezuniyet)
+                </p>
+
+                <p>
+                    Sosyal Hizmet Bölümü
+                    <br>
+                    Lisans - 2. Sınıf
+                </p>
+
+                <p>
+                    İngilizce hazırlık eğitimimi
+                    başarıyla tamamladım.
+                </p>
+
+                <span class="basari">
+                    1. Sınıf Ortalamam: 3,43 / 4,00
+                </span>
+
+            </div>
+
+        </section>
+
+        <section class="bolum">
+
+            <h2>Kariyer Yolculuğum</h2>
+
+            <div class="kart">
+
+                <h3>
+                    Zabıt Katipliği Sınav Başarısı
+                </h3>
+
+                <p class="tarih">2026</p>
+
+                <p>
+                    2026 yılında katıldığım
+                    zabıt katipliği uygulamalı
+                    klavye sınavını ve sözlü
+                    mülakatını başarıyla tamamladım.
+                </p>
+
+            </div>
+
+            <div class="kart">
+
+                <h3>
+                    İstanbul Çağlayan Adliyesi
+                </h3>
+
+                <p class="tarih">
+                    2027 - Planlanan Göreve Başlama
+                </p>
+
+                <p>
+                    İstanbul Adalet Sarayı
+                    bünyesinde zabıt katibi
+                    olarak görevime başlamayı
+                    planlıyorum.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="bolum">
+
+            <h2>Sertifikalarım ve Yeteneklerim</h2>
+
+            <div class="yetenekler">
+
+                <div class="kart">
+
+                    <h3>
+                        Bilgisayar Sertifikası
+                    </h3>
+
+                    <p>
+                        Bilgisayar kullanımı ve
+                        ofis programları konusunda
+                        bilgi ve beceri.
+                    </p>
+
+                </div>
+
+                <div class="kart">
+
+                    <h3>
+                        10 Parmak Klavye
+                    </h3>
+
+                    <p>
+                        On parmak klavye kullanma
+                        becerisi ve zabıt katipliği
+                        uygulamalı sınav başarısı.
+                    </p>
+
+                </div>
+
+                <div class="kart">
+
+                    <h3>
+                        Microsoft Office
+                    </h3>
+
+                    <p>
+                        Word, Excel ve PowerPoint
+                        programlarını kullanabilme.
+                    </p>
+
+                </div>
+
+                <div class="kart">
+
+                    <h3>
+                        İngilizce B2
+                    </h3>
+
+                    <p>
+                        İngilizce hazırlık eğitimi
+                        ve B2 düzeyinde dil bilgisi.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="bolum">
+
+            <h2>İlgi Alanlarım</h2>
+
+            <p>
+                Yeni yerler keşfetmek,
+                seyahat etmek ve farklı
+                kültürleri tanımak benim
+                için oldukça değerlidir.
+            </p>
+
+            <p>
+                Yüzmekten keyif alırım.
+                Kişisel gelişimime zaman
+                ayırmayı, yeni bilgiler
+                edinmeyi ve kendimi
+                farklı alanlarda geliştirmeyi
+                severim.
+            </p>
+
+        </section>
+
+    </div>
+
+</main>
+
+<div class="pdf-alani">
+
+    <button
+        class="pdf-buton"
+        type="button"
+        onclick="window.print()"
+    >
+        CV'mi PDF Olarak Kaydet
+    </button>
+
+</div>
+
+<footer>
+    <p>
+        Nisanaz Müftüoğlu
+        | Kişisel CV & Portfolyo
+    </p>
+</footer>
+
+</body>
+</html>
